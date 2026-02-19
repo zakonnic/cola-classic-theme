@@ -1,0 +1,41 @@
+{
+  "name": "cola-classic-theme",
+  "displayName": "Cola Classic Theme",
+  "description": "A light theme reminiscent of GitHub's style, based on a harmonious Coca-Cola\u2013inspired color palette: primarily dark brown for variables and fields, with contrasting red strings and blue keywords. The design is not overly colorful, while maintaining clearly distinguishable syntax elements.",
+  "version": "0.2.0",
+  "publisher": "zakonnic",
+  "license": "MIT",
+  "icon": "cola-classic.png",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/zakonnic/cola-classic-theme"
+  },
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "light",
+    "theme",
+    "cola",
+    "red",
+    "blue",
+    "clean"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Cola Classic Light",
+        "uiTheme": "vs",
+        "path": "./themes/cola-classic.json"
+      },
+      {
+        "label": "Cola Classic Light - No Bold",
+        "uiTheme": "vs",
+        "path": "./themes/cola-classic-no-bold.json"
+      }
+    ]
+  }
+}
